@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Campus ERP",
+  "description": "Enterprise Student Academic Management System with 7 role-based dashboards, PostgreSQL persistence, attendance, exams, timetable, finance, library, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
